@@ -1,103 +1,103 @@
-section,page,path,template,main menu,status,notes
-Home,Home,/,Home,,keep (same path),
-Cooling,Cooling,/cooling/,Hub,yes,keep (same path),
-Cooling,Ac Repair,/ac-repair/,Service,,keep (same path),
-Cooling,Ac Install,/ac-install/,Service,,keep (same path),
-Cooling,Ac Maintenance,/ac-maintenance/,Service,,keep (same path),
-Cooling,Mini Split Repair,/mini-split-repair/,Service,,keep (same path),
-Cooling,Mini Split Install,/mini-split-install/,Service,,keep (same path),
-Cooling,Mini Split Maintenance,/mini-split-maintenance/,Service,,keep (same path),
-Heating,Heating,/heating/,Hub,yes,NEW,Hub for all heating pages (menu: Heating). Replaces the old -old heating pages.
-Heating,Furnace Repair,/furnace-repair/,Service,,keep (same path),
-Heating,Furnace Install,/furnace-install/,Service,,keep (same path),
-Heating,Furnace Maintenance,/furnace-maintenance/,Service,,keep (same path),
-Heating,Heat Pump Repair,/heat-pump-repair/,Service,,keep (same path),
-Heating,Heat Pump Maintenance,/heat-pump-maintenance/,Service,,keep (same path),
-Heating,General Heating Install,/general-heating-install/,Service,,keep (same path),
-Heating,General Heating Maintenance,/general-heating-maintenance/,Service,,keep (same path),
-Heating,Smart Thermostat Service,/smart-thermostat-service/,Service,,keep (same path),
-Air Quality,Air Quality,/air-quality/,Hub,yes,NEW,"Hub for ducts, vents, insulation, air purifiers (menu: Air Quality)."
-Air Quality,Indoor Air Quality Assessment,/indoor-air-quality-assessment/,Service,,keep (same path),
-Air Quality,Air Duct Repair,/air-duct-repair/,Service,,keep (same path),
-Air Quality,Air Duct Install,/air-duct-install/,Service,,keep (same path),
-Air Quality,Air Duct Sealing,/air-duct-sealing/,Service,,keep (same path),
-Air Quality,Dryer Vent Cleaning,/dryer-vent-cleaning/,Service,,keep (same path),
-Air Quality,Attic Insulation Install,/attic-insulation-install/,Service,,keep (same path),
-Air Quality,Attic Fan Install,/attic-fan-install/,Service,,keep (same path),
-Water Heaters,Water Heater Install,/water-heater-install/,Service,yes,keep (same path),
-Water Heaters,Tankless Water Heater Install,/tankless-water-heater-install/,Service,,keep (same path),
-Water Heaters,Water Heater Financing,/water-heater-financing/,Service,,keep (same path),
-Chimney,Chimney Sweeping Cleaning,/chimney-sweeping-cleaning/,Service,yes,keep (same path),
-Commercial,Commercial Hvac,/commercial-hvac/,Service,yes,NEW,One strong commercial page (menu: Commercial). Replaces ~10 thin commercial /Service/ pages.
-Emergency,24 7 Emergency Services,/24-7-emergency-services/,Service,,keep (same path),
-Service Areas,Service Areas,/service-areas/,Hub,yes,keep (same path),
-Service Areas,HVAC Services Van Nuys,/hvac-services-van-nuys/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Sherman Oaks,/hvac-services-sherman-oaks/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Encino,/hvac-services-encino/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Tarzana,/hvac-services-tarzana/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Woodland Hills,/hvac-services-woodland-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Northridge,/hvac-services-northridge/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Studio City,/hvac-services-studio-city/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services North Hollywood,/hvac-services-north-hollywood/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Westwood,/hvac-services-westwood/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Beverly Hills,/hvac-services-beverly-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Hidden Hills,/hvac-services-hidden-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Bel Air,/hvac-services-bel-air/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Brentwood,/hvac-services-brentwood/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Tujunga,/hvac-services-tujunga/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Silver Lake,/hvac-services-silver-lake/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Fairfax,/hvac-services-fairfax/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Echo Park,/hvac-services-echo-park/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Eagle Rock,/hvac-services-eagle-rock/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Los Feliz,/hvac-services-los-feliz/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Hollywood,/hvac-services-hollywood/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Pasadena,/hvac-services-pasadena/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Mar Vista,/hvac-services-mar-vista/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Glendale,/hvac-services-glendale/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Sylmar,/hvac-services-sylmar/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Culver City,/hvac-services-culver-city/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Hollywood Hills,/hvac-services-hollywood-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services West Hollywood,/hvac-services-west-hollywood/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services West Los Angeles,/hvac-services-west-los-angeles/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Calabasas,/hvac-services-calabasas/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Pacific Palisades,/hvac-services-pacific-palisades/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Toluca Lake,/hvac-services-toluca-lake/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Santa Monica,/hvac-services-santa-monica/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Pacoima,/hvac-services-pacoima/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Arleta,/hvac-services-arleta/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Granada Hills,/hvac-services-granada-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services West Hills,/hvac-services-west-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Valley Village,/hvac-services-valley-village/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Porter Ranch,/hvac-services-porter-ranch/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Canoga Park,/hvac-services-canoga-park/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Reseda,/hvac-services-reseda/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services North Hills,/hvac-services-north-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Winnetka,/hvac-services-winnetka/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Burbank,/hvac-services-burbank/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Valley Glen,/hvac-services-valley-glen/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Lake Balboa,/hvac-services-lake-balboa/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Mission Hills,/hvac-services-mission-hills/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Sun Valley,/hvac-services-sun-valley/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Chatsworth,/hvac-services-chatsworth/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services San Fernando,/hvac-services-san-fernando/,City,,keep (same path),Needs real local content
-Service Areas,HVAC Services Panorama City,/hvac-services-panorama-city/,City,,keep (same path),Needs real local content
-Offers & Plans,Heating Offers,/heating-offers/,Offer,,keep (same path),
-Offers & Plans,Water Heater Offers,/water-heater-offers/,Offer,,keep (same path),
-Offers & Plans,Tornado Hvac Service Protection Plan,/tornado-hvac-service-protection-plan/,Offer,yes,keep (same path),
-Offers & Plans,Financing Options Plans,/financing-options-plans/,Offer,,keep (same path),
-Offers & Plans,Virtual Estimate,/virtual-estimate/,Offer,,keep (same path),
-Offers & Plans,Book Service,/book-service/,Offer,,keep (same path),
-Company,Our Services,/our-services/,Hub,,keep (same path),
-Company,About Us,/about-us/,Simple,,keep (same path),
-Company,Testimonials,/testimonials/,Simple,,keep (same path),
-Company,Our Projects,/our-projects/,Simple,,keep (same path),
-Company,Faqs,/faqs/,Simple,,keep (same path),
-Company,Careers,/careers/,Simple,,keep (same path),
-Company,Contact Us,/contact-us/,Simple,,keep (same path),
-Company,Community Involvement,/community-involvement/,Simple,,keep (same path),
-Company,Awards Recognition,/awards-recognition/,Simple,,keep (same path),
-Legal,Privacy Policy,/privacy-policy/,Simple,,keep (same path),
-Legal,Terms Conditions,/terms-conditions/,Simple,,keep (same path),
-Legal,Cookie Policy,/cookie-policy/,Simple,,keep (same path),
-Legal,Notice At Point Of Collection,/notice-at-point-of-collection/,Simple,,keep (same path),
-Utility (hidden from Google),Thank You Page,/thank-you-page/,Simple,,keep (same path),
+department,page type,category,page,path,canonical,schema,template,main menu,status,notes
+Core,Hub,Company,Our Services,/our-services/,https://[NEW DOMAIN]/our-services/,CollectionPage + BreadcrumbList,Hub,,keep (same path),
+Core,About,Company,About Us,/about-us/,https://[NEW DOMAIN]/about-us/,AboutPage + HVACBusiness,Simple,,keep (same path),
+Core,About,Company,Awards Recognition,/awards-recognition/,https://[NEW DOMAIN]/awards-recognition/,AboutPage + HVACBusiness,Simple,,keep (same path),
+Core,Careers,Company,Careers,/careers/,https://[NEW DOMAIN]/careers/,WebPage,Simple,,keep (same path),
+Core,About,Company,Community Involvement,/community-involvement/,https://[NEW DOMAIN]/community-involvement/,AboutPage + HVACBusiness,Simple,,keep (same path),
+Core,Contact,Company,Contact Us,/contact-us/,https://[NEW DOMAIN]/contact-us/,ContactPage + HVACBusiness,Simple,,keep (same path),
+Core,FAQ,Company,Faqs,/faqs/,https://[NEW DOMAIN]/faqs/,FAQPage,Simple,,keep (same path),
+Core,Projects,Company,Our Projects,/our-projects/,https://[NEW DOMAIN]/our-projects/,CollectionPage + ImageObject,Simple,,keep (same path),
+Core,Reviews,Company,Testimonials,/testimonials/,https://[NEW DOMAIN]/testimonials/,WebPage + AggregateRating (only real Google reviews),Simple,,keep (same path),
+Core,Home,Home,Home,/,https://[NEW DOMAIN]/,HVACBusiness + WebSite,Home,,keep (same path),
+Service,Hub,Air Quality,Air Quality,/air-quality/,https://[NEW DOMAIN]/air-quality/,CollectionPage + BreadcrumbList,Hub,yes,NEW,"Hub for ducts, vents, insulation, air purifiers (menu: Air Quality)."
+Service,Installation,Air Quality,Air Duct Install,/air-duct-install/,https://[NEW DOMAIN]/air-duct-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Repair,Air Quality,Air Duct Repair,/air-duct-repair/,https://[NEW DOMAIN]/air-duct-repair/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Specialty,Air Quality,Air Duct Sealing,/air-duct-sealing/,https://[NEW DOMAIN]/air-duct-sealing/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Installation,Air Quality,Attic Fan Install,/attic-fan-install/,https://[NEW DOMAIN]/attic-fan-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Installation,Air Quality,Attic Insulation Install,/attic-insulation-install/,https://[NEW DOMAIN]/attic-insulation-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Specialty,Air Quality,Dryer Vent Cleaning,/dryer-vent-cleaning/,https://[NEW DOMAIN]/dryer-vent-cleaning/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Specialty,Air Quality,Indoor Air Quality Assessment,/indoor-air-quality-assessment/,https://[NEW DOMAIN]/indoor-air-quality-assessment/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Specialty,Chimney,Chimney Sweeping Cleaning,/chimney-sweeping-cleaning/,https://[NEW DOMAIN]/chimney-sweeping-cleaning/,Service + BreadcrumbList + FAQPage,Service,yes,keep (same path),
+Service,Commercial,Commercial,Commercial Hvac,/commercial-hvac/,https://[NEW DOMAIN]/commercial-hvac/,Service + BreadcrumbList + FAQPage,Service,yes,NEW,One strong commercial page (menu: Commercial). Replaces ~10 thin commercial /Service/ pages.
+Service,Hub,Cooling,Cooling,/cooling/,https://[NEW DOMAIN]/cooling/,CollectionPage + BreadcrumbList,Hub,yes,keep (same path),
+Service,Installation,Cooling,Ac Install,/ac-install/,https://[NEW DOMAIN]/ac-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Maintenance,Cooling,Ac Maintenance,/ac-maintenance/,https://[NEW DOMAIN]/ac-maintenance/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Repair,Cooling,Ac Repair,/ac-repair/,https://[NEW DOMAIN]/ac-repair/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Installation,Cooling,Mini Split Install,/mini-split-install/,https://[NEW DOMAIN]/mini-split-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Maintenance,Cooling,Mini Split Maintenance,/mini-split-maintenance/,https://[NEW DOMAIN]/mini-split-maintenance/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Repair,Cooling,Mini Split Repair,/mini-split-repair/,https://[NEW DOMAIN]/mini-split-repair/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Emergency,Emergency,24 7 Emergency Services,/24-7-emergency-services/,https://[NEW DOMAIN]/24-7-emergency-services/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Hub,Heating,Heating,/heating/,https://[NEW DOMAIN]/heating/,CollectionPage + BreadcrumbList,Hub,yes,NEW,Hub for all heating pages (menu: Heating). Replaces the old -old heating pages.
+Service,Installation,Heating,Furnace Install,/furnace-install/,https://[NEW DOMAIN]/furnace-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Maintenance,Heating,Furnace Maintenance,/furnace-maintenance/,https://[NEW DOMAIN]/furnace-maintenance/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Repair,Heating,Furnace Repair,/furnace-repair/,https://[NEW DOMAIN]/furnace-repair/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Installation,Heating,General Heating Install,/general-heating-install/,https://[NEW DOMAIN]/general-heating-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Maintenance,Heating,General Heating Maintenance,/general-heating-maintenance/,https://[NEW DOMAIN]/general-heating-maintenance/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Maintenance,Heating,Heat Pump Maintenance,/heat-pump-maintenance/,https://[NEW DOMAIN]/heat-pump-maintenance/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Repair,Heating,Heat Pump Repair,/heat-pump-repair/,https://[NEW DOMAIN]/heat-pump-repair/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Specialty,Heating,Smart Thermostat Service,/smart-thermostat-service/,https://[NEW DOMAIN]/smart-thermostat-service/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Installation,Water Heaters,Tankless Water Heater Install,/tankless-water-heater-install/,https://[NEW DOMAIN]/tankless-water-heater-install/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Financing,Water Heaters,Water Heater Financing,/water-heater-financing/,https://[NEW DOMAIN]/water-heater-financing/,Service + BreadcrumbList + FAQPage,Service,,keep (same path),
+Service,Installation,Water Heaters,Water Heater Install,/water-heater-install/,https://[NEW DOMAIN]/water-heater-install/,Service + BreadcrumbList + FAQPage,Service,yes,keep (same path),
+Location,Hub,Service Areas,Service Areas,/service-areas/,https://[NEW DOMAIN]/service-areas/,CollectionPage + BreadcrumbList,Hub,yes,keep (same path),
+Location,City,Service Areas,HVAC Services Arleta,/hvac-services-arleta/,https://[NEW DOMAIN]/hvac-services-arleta/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Bel Air,/hvac-services-bel-air/,https://[NEW DOMAIN]/hvac-services-bel-air/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Beverly Hills,/hvac-services-beverly-hills/,https://[NEW DOMAIN]/hvac-services-beverly-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Brentwood,/hvac-services-brentwood/,https://[NEW DOMAIN]/hvac-services-brentwood/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Burbank,/hvac-services-burbank/,https://[NEW DOMAIN]/hvac-services-burbank/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Calabasas,/hvac-services-calabasas/,https://[NEW DOMAIN]/hvac-services-calabasas/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Canoga Park,/hvac-services-canoga-park/,https://[NEW DOMAIN]/hvac-services-canoga-park/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Chatsworth,/hvac-services-chatsworth/,https://[NEW DOMAIN]/hvac-services-chatsworth/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Culver City,/hvac-services-culver-city/,https://[NEW DOMAIN]/hvac-services-culver-city/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Eagle Rock,/hvac-services-eagle-rock/,https://[NEW DOMAIN]/hvac-services-eagle-rock/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Echo Park,/hvac-services-echo-park/,https://[NEW DOMAIN]/hvac-services-echo-park/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Encino,/hvac-services-encino/,https://[NEW DOMAIN]/hvac-services-encino/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Fairfax,/hvac-services-fairfax/,https://[NEW DOMAIN]/hvac-services-fairfax/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Glendale,/hvac-services-glendale/,https://[NEW DOMAIN]/hvac-services-glendale/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Granada Hills,/hvac-services-granada-hills/,https://[NEW DOMAIN]/hvac-services-granada-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Hidden Hills,/hvac-services-hidden-hills/,https://[NEW DOMAIN]/hvac-services-hidden-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Hollywood Hills,/hvac-services-hollywood-hills/,https://[NEW DOMAIN]/hvac-services-hollywood-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Hollywood,/hvac-services-hollywood/,https://[NEW DOMAIN]/hvac-services-hollywood/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Lake Balboa,/hvac-services-lake-balboa/,https://[NEW DOMAIN]/hvac-services-lake-balboa/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Los Feliz,/hvac-services-los-feliz/,https://[NEW DOMAIN]/hvac-services-los-feliz/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Mar Vista,/hvac-services-mar-vista/,https://[NEW DOMAIN]/hvac-services-mar-vista/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Mission Hills,/hvac-services-mission-hills/,https://[NEW DOMAIN]/hvac-services-mission-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services North Hills,/hvac-services-north-hills/,https://[NEW DOMAIN]/hvac-services-north-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services North Hollywood,/hvac-services-north-hollywood/,https://[NEW DOMAIN]/hvac-services-north-hollywood/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Northridge,/hvac-services-northridge/,https://[NEW DOMAIN]/hvac-services-northridge/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Pacific Palisades,/hvac-services-pacific-palisades/,https://[NEW DOMAIN]/hvac-services-pacific-palisades/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Pacoima,/hvac-services-pacoima/,https://[NEW DOMAIN]/hvac-services-pacoima/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Panorama City,/hvac-services-panorama-city/,https://[NEW DOMAIN]/hvac-services-panorama-city/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Pasadena,/hvac-services-pasadena/,https://[NEW DOMAIN]/hvac-services-pasadena/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Porter Ranch,/hvac-services-porter-ranch/,https://[NEW DOMAIN]/hvac-services-porter-ranch/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Reseda,/hvac-services-reseda/,https://[NEW DOMAIN]/hvac-services-reseda/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services San Fernando,/hvac-services-san-fernando/,https://[NEW DOMAIN]/hvac-services-san-fernando/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Santa Monica,/hvac-services-santa-monica/,https://[NEW DOMAIN]/hvac-services-santa-monica/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Sherman Oaks,/hvac-services-sherman-oaks/,https://[NEW DOMAIN]/hvac-services-sherman-oaks/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Silver Lake,/hvac-services-silver-lake/,https://[NEW DOMAIN]/hvac-services-silver-lake/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Studio City,/hvac-services-studio-city/,https://[NEW DOMAIN]/hvac-services-studio-city/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Sun Valley,/hvac-services-sun-valley/,https://[NEW DOMAIN]/hvac-services-sun-valley/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Sylmar,/hvac-services-sylmar/,https://[NEW DOMAIN]/hvac-services-sylmar/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Tarzana,/hvac-services-tarzana/,https://[NEW DOMAIN]/hvac-services-tarzana/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Toluca Lake,/hvac-services-toluca-lake/,https://[NEW DOMAIN]/hvac-services-toluca-lake/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Tujunga,/hvac-services-tujunga/,https://[NEW DOMAIN]/hvac-services-tujunga/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Valley Glen,/hvac-services-valley-glen/,https://[NEW DOMAIN]/hvac-services-valley-glen/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Valley Village,/hvac-services-valley-village/,https://[NEW DOMAIN]/hvac-services-valley-village/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Van Nuys,/hvac-services-van-nuys/,https://[NEW DOMAIN]/hvac-services-van-nuys/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services West Hills,/hvac-services-west-hills/,https://[NEW DOMAIN]/hvac-services-west-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services West Hollywood,/hvac-services-west-hollywood/,https://[NEW DOMAIN]/hvac-services-west-hollywood/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services West Los Angeles,/hvac-services-west-los-angeles/,https://[NEW DOMAIN]/hvac-services-west-los-angeles/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Westwood,/hvac-services-westwood/,https://[NEW DOMAIN]/hvac-services-westwood/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Winnetka,/hvac-services-winnetka/,https://[NEW DOMAIN]/hvac-services-winnetka/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Location,City,Service Areas,HVAC Services Woodland Hills,/hvac-services-woodland-hills/,https://[NEW DOMAIN]/hvac-services-woodland-hills/,Service (areaServed: City) + BreadcrumbList + FAQPage,City,,keep (same path),Needs real local content
+Offer,Booking,Offers & Plans,Book Service,/book-service/,https://[NEW DOMAIN]/book-service/,Offer or Service + BreadcrumbList,Offer,,keep (same path),
+Offer,Offer/Plan,Offers & Plans,Financing Options Plans,/financing-options-plans/,https://[NEW DOMAIN]/financing-options-plans/,Offer or Service + BreadcrumbList,Offer,,keep (same path),
+Offer,Offer/Plan,Offers & Plans,Heating Offers,/heating-offers/,https://[NEW DOMAIN]/heating-offers/,Offer or Service + BreadcrumbList,Offer,,keep (same path),
+Offer,Offer/Plan,Offers & Plans,Tornado Hvac Service Protection Plan,/tornado-hvac-service-protection-plan/,https://[NEW DOMAIN]/tornado-hvac-service-protection-plan/,Offer or Service + BreadcrumbList,Offer,yes,keep (same path),
+Offer,Booking,Offers & Plans,Virtual Estimate,/virtual-estimate/,https://[NEW DOMAIN]/virtual-estimate/,Offer or Service + BreadcrumbList,Offer,,keep (same path),
+Offer,Offer/Plan,Offers & Plans,Water Heater Offers,/water-heater-offers/,https://[NEW DOMAIN]/water-heater-offers/,Offer or Service + BreadcrumbList,Offer,,keep (same path),
+Policy,Legal,Legal,Cookie Policy,/cookie-policy/,https://[NEW DOMAIN]/cookie-policy/,WebPage (noindex not needed),Simple,,keep (same path),
+Policy,Legal,Legal,Notice At Point Of Collection,/notice-at-point-of-collection/,https://[NEW DOMAIN]/notice-at-point-of-collection/,WebPage (noindex not needed),Simple,,keep (same path),
+Policy,Legal,Legal,Privacy Policy,/privacy-policy/,https://[NEW DOMAIN]/privacy-policy/,WebPage (noindex not needed),Simple,,keep (same path),
+Policy,Legal,Legal,Terms Conditions,/terms-conditions/,https://[NEW DOMAIN]/terms-conditions/,WebPage (noindex not needed),Simple,,keep (same path),
+Utility,Thank you,Utility (hidden from Google),Thank You Page,/thank-you-page/,https://[NEW DOMAIN]/thank-you-page/,"WebPage, noindex",Simple,,keep (same path),

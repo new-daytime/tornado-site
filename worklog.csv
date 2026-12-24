@@ -1,0 +1,9 @@
+date,department,page(s),what changed,why,status
+2026-12-23,Tracking,Whole site,"Installed Google Tag Manager + GA4, verified live",No tracking existed,Done
+2026-12-23,Tracking,Whole site,"Phone-tap and online-booking conversions to Google Ads, tested in Preview, published",See which ads make the phone ring,Done
+2026-12-23,Core,Homepage,"New homepage built (call/book picker, prices, offers, sticky mobile bar, real photos)",Turn visits into calls,Draft live on GitHub
+2026-12-23,Planning,All pages,"Mapped all 245 old URLs: 98 keep, 146 redirect (url-map.csv)",Domain move without losing rankings,Done
+2026-12-23,Planning,All pages,"New sitemap: 102 pages, 6 templates (new-sitemap.csv)","Remove duplicates, one strong page per topic",Done
+2026-12-23,Planning,All pages,Issues log (issues.html) and old vs new (better.html),Show why each change matters,Done
+2026-12-24,Service,Furnace Repair,"First service page built, becomes the service template",Heating is where ads run,Draft live on GitHub
+2026-12-24,Planning,All pages,"Sitemap regrouped by department and page type, with schema and canonical per page",So work and schema stay organized by department,Done
