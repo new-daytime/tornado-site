@@ -1,0 +1,246 @@
+old path (tornadohvacca.com),action,new path (on the new domain),note
+/,keep,/,
+/post-a-job/,301,/careers/,leftover or duplicate
+/job-dashboard/,301,/careers/,leftover or duplicate
+/jobs/,301,/careers/,leftover or duplicate
+/notice-at-point-of-collection/,keep,/notice-at-point-of-collection/,
+/terms-conditions/,keep,/terms-conditions/,
+/cookie-policy/,keep,/cookie-policy/,
+/privacy-policy/,keep,/privacy-policy/,
+/virtual-estimate/,keep,/virtual-estimate/,
+/ac-install/,keep,/ac-install/,
+/ac-repair/,keep,/ac-repair/,
+/ac-maintenance/,keep,/ac-maintenance/,
+/furnace-repair/,keep,/furnace-repair/,
+/furnace-install/,keep,/furnace-install/,
+/furnace-maintenance/,keep,/furnace-maintenance/,
+/heat-pump-repair/,keep,/heat-pump-repair/,
+/mini-split-repair/,keep,/mini-split-repair/,
+/smart-thermostat-service/,keep,/smart-thermostat-service/,
+/mini-split-install/,keep,/mini-split-install/,
+/mini-split-maintenance/,keep,/mini-split-maintenance/,
+/general-heating-install/,keep,/general-heating-install/,
+/cooling/,keep,/cooling/,
+/attic-insulation-install/,keep,/attic-insulation-install/,
+/dryer-vent-cleaning/,keep,/dryer-vent-cleaning/,
+/air-duct-sealing/,keep,/air-duct-sealing/,
+/air-duct-install/,keep,/air-duct-install/,
+/air-duct-repair/,keep,/air-duct-repair/,
+/indoor-air-quality-assessment/,keep,/indoor-air-quality-assessment/,
+/service-areas/,keep,/service-areas/,
+/book-service/,keep,/book-service/,
+/tornado-hvac-service-protection-plan/,keep,/tornado-hvac-service-protection-plan/,
+/general-heating-maintenance/,keep,/general-heating-maintenance/,
+/heat-pump-maintenance/,keep,/heat-pump-maintenance/,
+/attic-fan-install/,keep,/attic-fan-install/,
+/maintenance-plans/,301,/tornado-hvac-service-protection-plan/,leftover or duplicate
+/heating-old/,301,/heating/,leftover or duplicate
+/general-heating-repair-old/,301,/heating/,leftover or duplicate
+/thank-you-page/,keep (noindex),/thank-you-page/,needed after forms; hide from Google
+/home/,301,/,leftover or duplicate
+/our-services/,keep,/our-services/,
+/water-heater-install/,keep,/water-heater-install/,
+/water-heater-offers/,keep,/water-heater-offers/,
+/tankless-water-heater-install/,keep,/tankless-water-heater-install/,
+/water-heater-financing/,keep,/water-heater-financing/,
+/cooling-offers-old/,301,/cooling/,leftover or duplicate
+/heating-offers/,keep,/heating-offers/,
+/customer-service/,301,/contact-us/,leftover or duplicate
+/24-7-emergency-services/,keep,/24-7-emergency-services/,
+/chimney-sweeping-cleaning/,keep,/chimney-sweeping-cleaning/,
+/careers/,keep,/careers/,
+/covid-19-safety-procedures/,301,/about-us/,leftover or duplicate
+/community-involvement/,keep,/community-involvement/,
+/awards-recognition/,keep,/awards-recognition/,
+/contact-us/,keep,/contact-us/,
+/financing-options-plans/,keep,/financing-options-plans/,
+/about-us/,keep,/about-us/,
+/testimonials/,keep,/testimonials/,
+/our-projects/,keep,/our-projects/,
+/faqs/,keep,/faqs/,
+/hvac-services-van-nuys/,keep,/hvac-services-van-nuys/,city page: rewrite with real local content
+/hvac-services-sherman-oaks/,keep,/hvac-services-sherman-oaks/,city page: rewrite with real local content
+/hvac-services-encino/,keep,/hvac-services-encino/,city page: rewrite with real local content
+/hvac-services-tarzana/,keep,/hvac-services-tarzana/,city page: rewrite with real local content
+/hvac-services-woodland-hills/,keep,/hvac-services-woodland-hills/,city page: rewrite with real local content
+/hvac-services-northridge/,keep,/hvac-services-northridge/,city page: rewrite with real local content
+/hvac-services-studio-city/,keep,/hvac-services-studio-city/,city page: rewrite with real local content
+/hvac-services-north-hollywood/,keep,/hvac-services-north-hollywood/,city page: rewrite with real local content
+/hvac-services-westwood/,keep,/hvac-services-westwood/,city page: rewrite with real local content
+/hvac-services-beverly-hills/,keep,/hvac-services-beverly-hills/,city page: rewrite with real local content
+/hvac-services-hidden-hills/,keep,/hvac-services-hidden-hills/,city page: rewrite with real local content
+/hvac-services-bel-air/,keep,/hvac-services-bel-air/,city page: rewrite with real local content
+/hvac-services-brentwood/,keep,/hvac-services-brentwood/,city page: rewrite with real local content
+/hvac-services-tujunga/,keep,/hvac-services-tujunga/,city page: rewrite with real local content
+/hvac-services-silver-lake/,keep,/hvac-services-silver-lake/,city page: rewrite with real local content
+/hvac-services-fairfax/,keep,/hvac-services-fairfax/,city page: rewrite with real local content
+/hvac-services-echo-park/,keep,/hvac-services-echo-park/,city page: rewrite with real local content
+/hvac-services-eagle-rock/,keep,/hvac-services-eagle-rock/,city page: rewrite with real local content
+/hvac-services-los-feliz/,keep,/hvac-services-los-feliz/,city page: rewrite with real local content
+/hvac-services-hollywood/,keep,/hvac-services-hollywood/,city page: rewrite with real local content
+/hvac-services-pasadena/,keep,/hvac-services-pasadena/,city page: rewrite with real local content
+/hvac-services-mar-vista/,keep,/hvac-services-mar-vista/,city page: rewrite with real local content
+/hvac-services-glendale/,keep,/hvac-services-glendale/,city page: rewrite with real local content
+/hvac-services-sylmar/,keep,/hvac-services-sylmar/,city page: rewrite with real local content
+/hvac-services-culver-city/,keep,/hvac-services-culver-city/,city page: rewrite with real local content
+/hvac-services-hollywood-hills/,keep,/hvac-services-hollywood-hills/,city page: rewrite with real local content
+/hvac-services-west-hollywood/,keep,/hvac-services-west-hollywood/,city page: rewrite with real local content
+/hvac-services-west-los-angeles/,keep,/hvac-services-west-los-angeles/,city page: rewrite with real local content
+/hvac-services-calabasas/,keep,/hvac-services-calabasas/,city page: rewrite with real local content
+/hvac-services-pacific-palisades/,keep,/hvac-services-pacific-palisades/,city page: rewrite with real local content
+/hvac-services-toluca-lake/,keep,/hvac-services-toluca-lake/,city page: rewrite with real local content
+/hvac-services-santa-monica/,keep,/hvac-services-santa-monica/,city page: rewrite with real local content
+/hvac-services-pacoima/,keep,/hvac-services-pacoima/,city page: rewrite with real local content
+/hvac-services-arleta/,keep,/hvac-services-arleta/,city page: rewrite with real local content
+/hvac-services-granada-hills/,keep,/hvac-services-granada-hills/,city page: rewrite with real local content
+/hvac-services-west-hills/,keep,/hvac-services-west-hills/,city page: rewrite with real local content
+/hvac-services-valley-village/,keep,/hvac-services-valley-village/,city page: rewrite with real local content
+/hvac-services-porter-ranch/,keep,/hvac-services-porter-ranch/,city page: rewrite with real local content
+/hvac-services-canoga-park/,keep,/hvac-services-canoga-park/,city page: rewrite with real local content
+/hvac-services-reseda/,keep,/hvac-services-reseda/,city page: rewrite with real local content
+/hvac-services-north-hills/,keep,/hvac-services-north-hills/,city page: rewrite with real local content
+/hvac-services-winnetka/,keep,/hvac-services-winnetka/,city page: rewrite with real local content
+/hvac-services-burbank/,keep,/hvac-services-burbank/,city page: rewrite with real local content
+/hvac-services-valley-glen/,keep,/hvac-services-valley-glen/,city page: rewrite with real local content
+/hvac-services-lake-balboa/,keep,/hvac-services-lake-balboa/,city page: rewrite with real local content
+/hvac-services-mission-hills/,keep,/hvac-services-mission-hills/,city page: rewrite with real local content
+/hvac-services-sun-valley/,keep,/hvac-services-sun-valley/,city page: rewrite with real local content
+/hvac-services-chatsworth/,keep,/hvac-services-chatsworth/,city page: rewrite with real local content
+/hvac-services-san-fernando/,keep,/hvac-services-san-fernando/,city page: rewrite with real local content
+/hvac-services-panorama-city/,keep,/hvac-services-panorama-city/,city page: rewrite with real local content
+/Service/tornado-hvac-protection-plans/,301,/tornado-hvac-service-protection-plan/,duplicate service page
+/Service/dryer-vent-system-tune-up-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-efficiency-check-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-duct-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-lint-removal-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/emergency-dryer-vent-cleaning-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/same-day-dryer-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-camera-inspection-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-fire-hazard-removal-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-sanitizing-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/bird-nest-removal-from-dryer-vent-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/exterior-dryer-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/laundry-room-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-booster-fan-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-safety-inspection-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-system-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-airflow-testing-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-unclogging-in-los-angeles-ca-by-tornado-hvac/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/residential-dryer-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-maintenance-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-inspection-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-cleaning-near-me-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-line-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/smart-thermostat-installation-in-los-angeles-ca/,301,/smart-thermostat-service/,duplicate service page
+/Service/a-c-preventive-maintenance-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/clogged-dryer-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/attic-sanitation-in-los-angeles-ca/,301,/attic-insulation-install/,duplicate service page
+/Service/attic-insulation-services-los-angeles-keeping-homes-comfortable-year-round/,301,/attic-insulation-install/,duplicate service page
+/Service/air-vents-cleaning-los-angeles-local-service-that-keeps-your-home-breathing-easy/,301,/air-duct-repair/,duplicate service page
+/Service/vent-cleaning-near-me-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/hvac-system-maintenance-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/hvac-duct-and-vent-cleaning-in-los-angeles-ca-2/,301,/air-duct-repair/,duplicate service page
+/Service/heating-system-repair-services-in-los-angeles-ca/,301,/furnace-repair/,duplicate service page
+/Service/a-c-system-dismantlement-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/walk-in-cooler-repair-in-los-angeles-ca/,301,/commercial-hvac/,duplicate service page
+/Service/system-tune-up-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/variable-refrigerant-flow-vrf-system-installation-in-los-angeles-ca/,301,/commercial-hvac/,duplicate service page
+/Service/refrigerant-recharge-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/radiant-heating-installation-in-los-angeles-ca/,301,/general-heating-install/,duplicate service page
+/Service/humidifier-installation-in-los-angeles-ca/,301,/air-quality/,duplicate service page
+/Service/hydronic-heating-repair-in-los-angeles-ca/,301,/furnace-repair/,duplicate service page
+/Service/hvac-inspection-in-los-angeles-ca-for-safer-and-more-efficient-home-comfort/,301,/ac-repair/,duplicate service page
+/Service/hvac-contractor-services-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/home-ventilation-solutions-in-los-angeles-ca/,301,/air-quality/,duplicate service page
+/Service/heating-repair-in-los-angeles-ca/,301,/furnace-repair/,duplicate service page
+/Service/heating-and-cooling-diagnostics-in-los-angeles-ca/,301,/furnace-repair/,duplicate service page
+/Service/geothermal-hvac-installation-in-los-angeles-ca/,301,/general-heating-install/,duplicate service page
+/Service/furnace-repair-in-los-angeles-ca/,301,/furnace-repair/,duplicate service page
+/Service/emergency-hvac-service-in-los-angeles-ca/,301,/24-7-emergency-services/,duplicate service page
+/Service/emergency-heating-repair-in-los-angeles-ca/,301,/24-7-emergency-services/,duplicate service page
+/Service/ductwork-installation-in-los-angeles-ca/,301,/air-duct-install/,duplicate service page
+/Service/duct-cleaning-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/attic-fan-installation-in-los-angeles-ca/,301,/attic-fan-install/,duplicate service page
+/Service/dryer-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/hvac-maintenance-services-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/hvac-tune-up-in-los-angeles-ca-by-tornado-hvac/,301,/ac-maintenance/,duplicate service page
+/Service/insulation-installation-in-los-angeles-ca/,301,/attic-insulation-install/,duplicate service page
+/Service/insulation-cleaning-in-los-angeles-ca/,301,/attic-insulation-install/,duplicate service page
+/Service/ducts-cleaning-services-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/hvac-duct-and-vent-repair-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/hvac-duct-and-vent-installation-in-los-angeles-ca/,301,/air-duct-install/,duplicate service page
+/Service/hvac-duct-and-vent-cleaning-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/ductless-heating-and-a-c-services-in-los-angeles-ca/,301,/mini-split-install/,duplicate service page
+/Service/heating-system-repair-in-los-angeles-ca/,301,/furnace-repair/,duplicate service page
+/Service/heating-system-maintenance-in-los-angeles-ca/,301,/general-heating-maintenance/,duplicate service page
+/Service/thermostat-repair-in-los-angeles-ca/,301,/smart-thermostat-service/,duplicate service page
+/Service/residential-hvac-services-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/commercial-hvac-services-in-los-angeles-ca/,301,/commercial-hvac/,duplicate service page
+/Service/dryer-vent-installation-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/air-handler-installation-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/blower-motor-replacement-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/comprehensive-hvac-assessment-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/condensate-drain-cleaning-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/control-panel-troubleshooting-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/energy-efficiency-upgrades-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/evaporator-coil-cleaning-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/filter-replacement-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/gas-furnace-installation-in-los-angeles-ca/,301,/furnace-install/,duplicate service page
+/Service/hvac-zoning-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/indoor-air-purification-in-los-angeles-ca/,301,/air-quality/,duplicate service page
+/Service/multi-zone-system-installation-in-los-angeles-ca/,301,/mini-split-install/,duplicate service page
+/Service/rooftop-unit-service-in-los-angeles-ca/,301,/commercial-hvac/,duplicate service page
+/Service/uv-air-sanitizer-installation-in-los-angeles-ca/,301,/air-quality/,duplicate service page
+/Service/ventilation-system-installation-in-los-angeles-ca/,301,/air-quality/,duplicate service page
+/Service/zone-damper-installation-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/air-duct-cleaning-near-me-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/heating-system-installation-in-los-angeles-ca/,301,/general-heating-install/,duplicate service page
+/Service/air-duct-cleaning-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/air-ducts-inspections-in-los-angeles-ca/,301,/air-duct-repair/,duplicate service page
+/Service/attic-cleaning-in-los-angeles-ca/,301,/attic-insulation-install/,duplicate service page
+/Service/attic-insulation-replacement-los-angeles-ca/,301,/attic-insulation-install/,duplicate service page
+/Service/commercial-air-duct-cleaning-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/ac-compressor-repair-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/ac-refrigerant-recharge-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/condenser-repair-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/evaporator-coil-repair-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/ac-fan-motor-repair-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/ac-system-tune-up-in-los-angeles-ca/,301,/ac-maintenance/,duplicate service page
+/Service/commercial-dryer-vent-cleaning-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/airflow-troubleshooting-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/ac-leak-detection-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/dryer-vent-line-replacement-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-rerouting-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/dryer-vent-cover-installation-in-los-angeles-ca/,301,/dryer-vent-cleaning/,duplicate service page
+/Service/commercial-hvac-system-replacement-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/commercial-hvac-repair-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/property-management-hvac-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/commercial-hvac-preventive-maintenance-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/rooftop-hvac-unit-replacement-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/hotel-hvac-ptac-services-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/commercial-refrigeration-maintenance-los-angeles/,301,/commercial-hvac/,duplicate service page
+/Service/ac-unit-replacement-in-los-angeles-ca/,301,/ac-install/,duplicate service page
+/Service/heat-pump-installation-in-los-angeles-ca/,301,/mini-split-install/,duplicate service page
+/Service/emergency-ac-repair-los-angeles/,301,/24-7-emergency-services/,duplicate service page
+/Service/central-air-conditioning-repair-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/hvac-repair-in-los-angeles-ca/,301,/ac-repair/,duplicate service page
+/Service/complete-hvac-system-replacement-los-angeles/,301,/ac-install/,duplicate service page
+/Service/,301,/our-services/,duplicate service index
+/areas-we-serve/air-duct-cleaning-oxnard-and-los-angeles-ca/,301,/service-areas/,outside current city pages; rebuild as a real page if Tornado opens there
+/areas-we-serve/air-duct-cleaning-pacific-palisades/,301,/hvac-services-pacific-palisades/,merge into city page
+/areas-we-serve/air-duct-cleaning-orange-county/,301,/service-areas/,outside current city pages; rebuild as a real page if Tornado opens there
+/areas-we-serve/air-duct-cleaning-newport-beach/,301,/service-areas/,outside current city pages; rebuild as a real page if Tornado opens there
+/areas-we-serve/air-duct-cleaning-malibu/,301,/service-areas/,outside current city pages; rebuild as a real page if Tornado opens there
+/areas-we-serve/air-duct-cleaning-irvine-local-service-in-los-angeles-ca/,301,/service-areas/,outside current city pages; rebuild as a real page if Tornado opens there
+/areas-we-serve/air-duct-cleaning-culver-city/,301,/hvac-services-culver-city/,merge into city page
+/areas-we-serve/air-duct-cleaning-brentwood/,301,/hvac-services-brentwood/,merge into city page
+/areas-we-serve/air-duct-cleaning-bel-air-in-los-angeles-ca/,301,/hvac-services-bel-air/,merge into city page
+/areas-we-serve/air-duct-cleaning-in-anaheim/,301,/service-areas/,outside current city pages; rebuild as a real page if Tornado opens there
+/areas-we-serve/air-duct-cleaning-hollywood-trusted-local-service-in-los-angeles-ca/,301,/hvac-services-hollywood/,merge into city page
+/areas-we-serve/air-duct-cleaning-beverly-hills-local-service-you-can-trust-in-los-angeles-ca/,301,/hvac-services-beverly-hills/,merge into city page
+/areas-we-serve/air-duct-cleaning-santa-monica/,301,/hvac-services-santa-monica/,merge into city page
+/areas-we-serve/air-duct-cleaning-westwood-in-los-angeles-ca/,301,/hvac-services-westwood/,merge into city page
+/areas-we-serve/vent-cleaning-pasadena-in-los-angeles-ca/,301,/hvac-services-pasadena/,merge into city page
+/areas-we-serve/air-duct-cleaning-sherman-in-oaks/,301,/hvac-services-sherman-oaks/,merge into city page
+/areas-we-serve/dryer-vent-cleaning-chatsworth-ca/,301,/hvac-services-chatsworth/,merge into city page
+/areas-we-serve/,301,/service-areas/,duplicate area index
