@@ -14,3 +14,4 @@ date,department,page(s),what changed,why,status
 2026-12-24,Service,"Hubs: /cooling/, /heating/, /air-quality/","Built hub pages linking every child service",Menu and internal links point somewhere real,Draft live on GitHub
 2026-12-24,Location,Van Nuys,"City template built. Real job photos and local reviews left as marked slots",Pack: city pages need real local proof,Needs job photos + reviews
 2026-12-24,Core,Homepage,"Menu and service cards now link to the real pages",No dead links,Done
+2026-12-24,Location,All 50 city pages + /service-areas/ hub,"Built every city page from the Van Nuys template, grouped by region (Valley, Westside, Central & East LA) with nearby areas. Each shows a preview note: needs 2-3 real local jobs + local reviews before launch",Full site ready to show; pack requires real local proof to rank,Draft live on GitHub

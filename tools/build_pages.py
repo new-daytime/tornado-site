@@ -3,7 +3,7 @@ Run: python3 tools/build_pages.py   (Furnace Repair is built by build_furnace.py
 """
 import json, re, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from pages import SERVICES, HUBS, CITIES, IMG
+from pages import SERVICES, HUBS, CITIES, IMG, REGIONS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOMAIN = 'https://[NEW DOMAIN]'
@@ -214,9 +214,11 @@ def build_city(c):
 ''' + ''.join(f'<div style="background:#fff;border:2px dashed #C9D3E0;border-radius:14px;padding:22px;color:#5A6779;font-size:14px;line-height:1.5"><b style="color:#0A1628">[JOB PHOTO {n}]</b><br>Real {city} job: photo, what we did, neighborhood. Needed from the team.</div>' for n in (1, 2, 3)) + f'''</div>
 <div style="background:#fff;border:2px dashed #C9D3E0;border-radius:14px;padding:22px;color:#5A6779;font-size:14px"><b style="color:#0A1628">[{city.upper()} CUSTOMER REVIEWS]</b> Real Google reviews from {city} customers go here, quoted with permission.</div>
 </div></section>'''
+    note = (f'''<section style="background:#FFF4E0;border-bottom:1px solid #F5D9A8"><div style="max-width:1240px;margin:0 auto;padding:18px 24px;font-size:15px;color:#7C2D12;line-height:1.55"><b>Preview note (removed before launch):</b> This page is built and ready. To rank in Google for {city}, it needs real proof: 2-3 jobs we did in {city} (photo + what we did) and reviews from {city} customers. Next step: pull past {city} customers from Workiz/GHL and send them a review request.</div></section>''' if c.get('preview') else '')
     body = f'''
 {top()}
-{hero("van", [("Home", "../"), ("Service Areas", None), (city, None)], "HVAC SERVICE · " + city.upper(), "Heating &amp; AC in", city + ".", "Local techs for AC, furnace, mini-split, duct and water heater work in " + city + ". Price before we start.", "Call (818) 740-5813", "Book Online →", "CSLB License #1118482 · Same-day service when available")}
+{hero("van", [("Home", "../"), ("Service Areas", "../service-areas/"), (city, None)], "HVAC SERVICE · " + city.upper(), "Heating &amp; AC in", city + ".", "Local techs for AC, furnace, mini-split, duct and water heater work in " + city + ". Price before we start.", "Call (818) 740-5813", "Book Online →", "CSLB License #1118482 · Same-day service when available")}
+{note}
 <section style="max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:36px">
 <div style="flex:1 1 460px;display:flex;flex-direction:column;gap:14px">{kicker("ABOUT " + city.upper())}{h2("Your " + city + " HVAC team")}
 <p style="font-size:16px;color:#3B4A60;line-height:1.6">{c["area"]}</p>
@@ -233,6 +235,24 @@ def build_city(c):
     write(c['path'], head(f'HVAC Services in {city}, CA | Tornado HVAC', f'AC, furnace, mini-split and duct service in {city}. Local licensed techs. Call (818) 740-5813.', ld) + body)
 
 
+def build_areas():
+    blocks = ''
+    for region, (slugs, blurb) in REGIONS.items():
+        links = ''.join(f'<a href="../hvac-services-{sl}/" style="border:1px solid #DDE4EE;border-radius:999px;padding:10px 16px;font-weight:600;font-size:14px;color:#0A1628;background:#fff">{c["city"]}</a>'
+                        for sl in slugs for c in CITIES if c['path'] == f'hvac-services-{sl}')
+        blocks += f'<div style="display:flex;flex-direction:column;gap:12px">{kicker(region.upper())}<p style="font-size:15px;color:#3B4A60;max-width:760px">{blurb}</p><div style="display:flex;flex-wrap:wrap;gap:10px">{links}</div></div>'
+    body = f'''
+{top()}
+{hero("van", [("Home", "../"), ("Service Areas", None)], "SERVICE AREAS", "HVAC service across", "Los Angeles.", "Based in Van Nuys, serving the San Fernando Valley, the Westside and Central and East LA.", "Call (818) 740-5813", "Book Online →", "Call to confirm service for your ZIP code")}
+<section style="max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:40px">{blocks}</section>
+{TRUST}
+{cta_band("Not sure we cover your area? Call and ask.")}
+{bottom()}'''
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Tornado HVAC service areas", "url": f"{DOMAIN}/service-areas/"},
+          breadcrumb_ld([("Home", "/"), ("Service Areas", "/service-areas/")])]
+    write("service-areas", head("HVAC Service Areas | Tornado HVAC", "Heating and AC service across the San Fernando Valley, the Westside and Central LA. Call (818) 740-5813.", ld) + body)
+
+
 if __name__ == '__main__':
     for s in SERVICES:
         build_service(s)
@@ -240,4 +260,5 @@ if __name__ == '__main__':
         build_hub(h)
     for c in CITIES:
         build_city(c)
+    build_areas()
     print(f'built {len(SERVICES)} service, {len(HUBS)} hub, {len(CITIES)} city pages')

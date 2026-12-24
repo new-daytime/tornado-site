@@ -343,3 +343,31 @@ CITIES = [
          nearby=['Sherman Oaks', 'North Hollywood', 'Encino', 'Lake Balboa', 'Valley Glen', 'Panorama City', 'Reseda', 'Studio City'],
          area='Van Nuys is home base for Tornado HVAC. Valley summers regularly push past 100°F, so a working AC is not optional here, and older homes in the area often have original ducts and wall furnaces that need attention.'),
 ]
+
+# ---- All city pages (preview). Real local proof still needed; each page shows a note saying so. ----
+REGIONS = {
+    'San Fernando Valley': (['west-hills', 'hidden-hills', 'calabasas', 'woodland-hills', 'canoga-park', 'chatsworth', 'winnetka', 'tarzana',
+                             'reseda', 'porter-ranch', 'northridge', 'granada-hills', 'encino', 'lake-balboa', 'van-nuys', 'north-hills',
+                             'mission-hills', 'sylmar', 'san-fernando', 'pacoima', 'arleta', 'panorama-city', 'sherman-oaks', 'valley-glen',
+                             'valley-village', 'studio-city', 'north-hollywood', 'toluca-lake', 'sun-valley', 'burbank', 'tujunga'],
+                            'Valley summers regularly push past 100°F, so air conditioning works hard here, and many homes still run older ducts, furnaces and wall heaters.'),
+    'Westside': (['pacific-palisades', 'brentwood', 'bel-air', 'westwood', 'west-los-angeles', 'santa-monica', 'mar-vista', 'culver-city', 'beverly-hills'],
+                 'Milder coastal weather means many homes have older or smaller systems, and ductless mini-splits are a popular upgrade for homes and additions without ducts.'),
+    'Central & East LA': (['west-hollywood', 'fairfax', 'hollywood', 'hollywood-hills', 'los-feliz', 'silver-lake', 'echo-park', 'glendale', 'eagle-rock', 'pasadena'],
+                          'Hillside homes, older bungalows and apartment buildings are common here, and ductless mini-splits are often the fix where ductwork is hard to run.'),
+}
+SPECIAL = {'bel-air': 'Bel Air', 'west-los-angeles': 'West Los Angeles'}
+
+
+def city_name(slug):
+    return SPECIAL.get(slug, ' '.join(w.capitalize() for w in slug.split('-')))
+
+
+ALL_CITIES = []
+for region, (slugs, blurb) in REGIONS.items():
+    for n, slug in enumerate(slugs):
+        if slug == 'van-nuys':
+            continue
+        near = [city_name(s) for s in (slugs[max(0, n - 3):n] + slugs[n + 1:n + 4])]
+        ALL_CITIES.append(dict(path=f'hvac-services-{slug}', city=city_name(slug), region=region, nearby=near, area=blurb, preview=True))
+CITIES = [dict(CITIES[0], region='San Fernando Valley', preview=True)] + ALL_CITIES
