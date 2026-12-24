@@ -7,3 +7,5 @@ date,department,page(s),what changed,why,status
 2026-12-23,Planning,All pages,Issues log (issues.html) and old vs new (better.html),Show why each change matters,Done
 2026-12-24,Service,Furnace Repair,"First service page built, becomes the service template",Heating is where ads run,Draft live on GitHub
 2026-12-24,Planning,All pages,"Sitemap regrouped by department and page type, with schema and canonical per page",So work and schema stay organized by department,Done
+2026-12-24,Planning,All pages,"Checked plan against ARSS SEO Pack v1.0: dropped FAQPage from schema plan (no rich result for service sites), flagged city pages for proof-or-consolidate","Follow the pack; avoid doorway pages",Done
+2026-12-24,Service,Furnace Repair,"Built before SERP research (pack gate 2 skipped). Needs competitor evidence sheet + baseline, then revise",Pack: research before creation,To do
