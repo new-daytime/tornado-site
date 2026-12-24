@@ -10,3 +10,7 @@ date,department,page(s),what changed,why,status
 2026-12-24,Planning,All pages,"Checked plan against ARSS SEO Pack v1.0: dropped FAQPage from schema plan (no rich result for service sites), flagged city pages for proof-or-consolidate","Follow the pack; avoid doorway pages",Done
 2026-12-24,Service,Furnace Repair,"Built before SERP research (pack gate 2 skipped). Needs competitor evidence sheet + baseline, then revise",Pack: research before creation,To do
 2026-12-24,Planning,All pages,"Built SEO agent v1 (job description from SEO Pack, 14-day page locks, department backlog, needs-human list, daily GitHub Action). Launch checklist for tonight","Daily work without prompting",Ready to launch
+2026-12-24,Service,"25 service pages (Cooling, Heating, Air Quality, Water Heaters, Chimney, Commercial, Emergency)","Built from one template: problem picker, how it works, offer or plan block, FAQ, related links, Service + Breadcrumb schema",One page per search intent; every button calls or books,Draft live on GitHub
+2026-12-24,Service,"Hubs: /cooling/, /heating/, /air-quality/","Built hub pages linking every child service",Menu and internal links point somewhere real,Draft live on GitHub
+2026-12-24,Location,Van Nuys,"City template built. Real job photos and local reviews left as marked slots",Pack: city pages need real local proof,Needs job photos + reviews
+2026-12-24,Core,Homepage,"Menu and service cards now link to the real pages",No dead links,Done

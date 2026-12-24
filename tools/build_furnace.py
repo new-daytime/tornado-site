@@ -6,8 +6,8 @@ s = (ROOT / 'index.html').read_text()
 head = s[:s.index('<body>') + len('<body>')]
 i = s.index('<div style="background: #C81E28; color: #FFFFFF; font-size: 13px')
 j = s.index('</header>') + len('</header>')
-TOP = s[i:j].replace('href="./"', 'href="../"').replace('href="furnace-repair/"', 'href="./"')
-bottom = s[s.index('<footer'):s.index('</body>')]
+TOP = re.sub(r'href="(?!https?:|tel:|#|\.\./)([^"]*)"', lambda m: 'href="../' + ('' if m.group(1) == './' else m.group(1)) + '"', s[i:j])
+bottom = re.sub(r'href="(?!https?:|tel:|#|\.\./)([^"]*)"', r'href="../\1"', s[s.index('<footer'):s.index('</body>')])
 
 TEL = 'tel:+18187405813'
 BOOK = 'https://online-booking.workiz.com/?ac=2ca59ffdc14c8a6026d37cc3ae2945dc880f34bf35ef12141bcb3db3a766ed13'
@@ -57,9 +57,9 @@ faq_html = ''.join(
 faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
 
-related = ["Furnace installation", "Furnace maintenance", "Heat pump repair", "24/7 emergency service", "Protection Plan", "Financing"]
-rel_html = ''.join(f'<a href="#" style="border:1px solid #DDE4EE;border-radius:999px;padding:10px 16px;font-weight:600;font-size:14px;color:#0A1628;background:#fff">{t}</a>' for t in related)
-cities = "Van Nuys · Sherman Oaks · Encino · Tarzana · Woodland Hills · Studio City · North Hollywood · Northridge · Reseda · Canoga Park · Chatsworth · Burbank · Glendale · Pasadena · Beverly Hills · Santa Monica"
+related = [("Furnace Installation", "furnace-install"), ("Furnace Maintenance", "furnace-maintenance"), ("Heat Pump Repair", "heat-pump-repair"), ("24/7 Emergency HVAC", "24-7-emergency-services")]
+rel_html = ''.join(f'<a href="../{p}/" style="border:1px solid #DDE4EE;border-radius:999px;padding:10px 16px;font-weight:600;font-size:14px;color:#0A1628;background:#fff">{t}</a>' for t, p in related)
+cities = "<a href=\"../hvac-services-van-nuys/\" style=\"color:#C81E28\">Van Nuys</a> · Sherman Oaks · Encino · Tarzana · Woodland Hills · Studio City · North Hollywood · Northridge · Reseda · Canoga Park · Chatsworth · Burbank · Glendale · Pasadena · Beverly Hills · Santa Monica"
 
 body = f'''
 {TOP}
@@ -67,7 +67,7 @@ body = f'''
 <img src="{U}photo-0-33164a59.jpg" alt="Tornado HVAC technician on a heating job" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
 <div style="position:relative;background:linear-gradient(90deg,#0A1628 0%,#0A1628 50%,rgba(10,22,40,.5) 100%)">
 <div style="max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-direction:column;gap:20px">
-<p style="font-size:13px;color:#B9C6D8"><a href="../" style="color:#B9C6D8">Home</a> › Heating › Furnace Repair</p>
+<p style="font-size:13px;color:#B9C6D8"><a href="../" style="color:#B9C6D8">Home</a> › <a href="../heating/" style="color:#B9C6D8">Heating</a> › Furnace Repair</p>
 <p style="font-size:13px;font-weight:700;letter-spacing:.14em;color:#FF8A8F">FURNACE REPAIR · LOS ANGELES &amp; THE VALLEY</p>
 <h1 class="hero-h1" style="font-size:56px;line-height:1.02;font-style:italic;font-weight:800;max-width:720px">Furnace out? We'll get your <span style="color:#FF4A52">heat back on.</span></h1>
 <p style="font-size:18px;line-height:1.5;color:#D5DEEA;max-width:600px">Same-day furnace repair from local, licensed techs. Clear price before we start, every brand serviced.</p>
